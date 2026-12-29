@@ -44,12 +44,14 @@ A joystick commands a steering angle, an **SG90 servo** turns the wheel through 
 
 **Hardware note:** The battery pack positive must not be connected to the Arduino 5V pin. Only the grounds are shared.
 
+**Test setup:** The first joystick test was run with the servo unloaded and powered from the Arduino 5V supply. The separate servo supply will be added before any load or jam testing.
+
 ## Testing and Verification
 
 | Test | Expected result | Outcome |
 |---|---|---|
 | Angle potentiometer, full turn | Reads about 0 to 1023 | Passed (0 to 1023) |
-| Joystick steering | Servo follows the joystick within ±30° | Not yet tested |
+| Joystick steering | Servo follows the joystick within ±30° | Passed (full range, returns to 0°) |
 | Measured wheel angle | Reading follows the servo through the linkage | Not yet tested |
 
 ## Repository Structure
